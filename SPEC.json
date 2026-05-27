@@ -1,0 +1,24 @@
+{
+  "title": "AgentQueue",
+  "one_liner": "A lightweight dashboard for planning, tracking, and comparing parallel AI coding agent tasks across your projects.",
+  "problem_statement": "Developers using multiple AI coding agents like Claude Code, Codex, or OpenCode struggle to keep track of what tasks they've dispatched, which agent handled which job, and how results compared. There is no simple, local-first way to log agent runs, capture outcomes, and review patterns over time. AgentQueue fills this gap with a minimal, browser-based task ledger that requires no setup and stores everything locally.",
+  "target_user": "HN-savvy developers and early adopters who are actively experimenting with agentic coding tools and want a scratchpad-style tracker to manage their agent workflows.",
+  "features": [
+    "Task Board: Create, edit, and delete agent task cards with fields for task description, chosen agent (e.g. Claude Code, Codex, OpenCode, custom), status (queued / running / done / failed), and free-text notes — all persisted in localStorage.",
+    "Run Log: A chronological, append-only log of completed agent runs showing task name, agent used, duration estimate, outcome summary, and a user-assigned quality rating (1–5 stars) so users can spot which agents perform best for which task types.",
+    "Comparison View: A simple side-by-side or table view that aggregates run log entries by agent, displaying average rating, task count, and most common task categories — giving users a quick empirical sense of agent strengths without any backend analytics."
+  ],
+  "non_goals": [
+    "No actual integration or API calls to any AI agent or coding service — this is purely a manual tracking tool.",
+    "No user authentication, accounts, cloud sync, or sharing features.",
+    "No code editor, terminal emulation, diff viewer, or any IDE-like functionality.",
+    "No team or multi-user collaboration features."
+  ],
+  "technical_constraints": [
+    "Client-side only — no API routes, no server components that fetch external data, no backend of any kind.",
+    "All state persisted exclusively in localStorage using a versioned JSON schema to allow future migrations.",
+    "No authentication or user identity of any kind.",
+    "Built as a single-page Next.js app using React functional components and Tailwind CSS for all styling.",
+    "No external databases, ORMs, or third-party analytics SDKs."
+  ]
+}
